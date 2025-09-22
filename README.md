@@ -1,0 +1,1 @@
+This project analyzes wildlife observation data across multiple national parks and examines the relationship between species categories and conservation status. The goal is to identify which species are most at risk and which species are most commonly observed at each park.
